@@ -1,12 +1,12 @@
 Welcome to the Gascogne wiki!
 
 # Project Tasks : 
-* Control law for each robot to follow a periodic trajectory
-* Broadcast of its position by the robot
-* Centralisation of robots positions on the computer 
-* Drawing of the secure zones
-* Subpaving from the image to improve the efficiency of the state observer
-* Implementation of the causal state observer
+* Control law for each robot to follow a periodic trajectory [TODO]
+* Broadcast of its position by the robot [TODO]
+* Centralisation of robots positions on the computer [TODO] 
+* Drawing of the secure zones [DONE]
+* Subpaving from the image to improve the efficiency of the state observer [TODO]
+* Implementation of the causal state observer [TODO]
 
 # Current Tasks : 
 * Sylvain / Thomas / Eric: command law
