@@ -6,6 +6,7 @@ Welcome to the Gascogne wiki!
 * 
 * 
 * 
+
 # Current Tasks : 
 * Sylvain / Thomas / Eric: command law
 * Maël / David : Paving of the Bay of Biscay
