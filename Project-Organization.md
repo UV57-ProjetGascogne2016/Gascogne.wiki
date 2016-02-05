@@ -1,11 +1,11 @@
 Welcome to the Gascogne wiki!
 
 # Project Tasks : 
-*
-*
-*
-*
-*
+* 
+* 
+* 
+* 
+* 
 # Current Tasks : 
 * Sylvain / Thomas / Eric: command law
 * Maël / David : Paving of the Bay of Biscay
